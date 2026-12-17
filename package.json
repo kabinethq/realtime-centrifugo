@@ -1,0 +1,45 @@
+{
+  "name": "@kabinet/realtime-centrifugo",
+  "version": "0.1.0",
+  "description": "The Centrifugo realtime transport for the kabinet client.",
+  "license": "MIT",
+  "homepage": "https://kabinethq.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kabinethq/realtime-centrifugo.git"
+  },
+  "keywords": [
+    "admin",
+    "kabinet",
+    "realtime",
+    "centrifugo"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "prepack": "pnpm build"
+  },
+  "peerDependencies": {
+    "@kabinet/api": "^0.2.18"
+  },
+  "dependencies": {
+    "centrifuge": "5.8.0"
+  },
+  "devDependencies": {
+    "@kabinet/api": "^0.2.18",
+    "typescript": "6.0.3",
+    "vite": "8.4.1"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
